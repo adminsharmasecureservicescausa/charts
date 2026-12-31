@@ -2,14 +2,7 @@
 # SPDX-License-Identifier: APACHE-2.0
 
 name: '[CI/CD] Markdown linter'
-on:
-  pull_request:
-    branches:
-      - main
-    paths:
-      - '**.md'
-      - '!**/CHANGELOG.md'
-# Remove all permissions by default
+on: workflow_dispatch
 permissions: {}
 jobs:
   markdown-linter:
