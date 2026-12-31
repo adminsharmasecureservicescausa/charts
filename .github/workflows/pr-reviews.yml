@@ -3,14 +3,7 @@
 
 # NOTE: This workflow is maintained in the https://github.com/bitnami/support repository
 name: '[Support] PR review comment card movements'
-on:
-  pull_request_review_comment:
-    types:
-      - created
-  pull_request_review:
-    types:
-      - submitted
-      - dismissed
+on: workflow_dispatch
 permissions: {}
 # Avoid concurrency over the same issue
 concurrency:
