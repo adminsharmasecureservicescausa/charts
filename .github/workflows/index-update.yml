@@ -1,8 +1,5 @@
 name: '[Index] Sync index.yaml with OCI releases'
-on:
-  schedule:
-    - cron: "*/30 * * * *"
-# Remove all permissions by default.
+on: workflow_dispatch
 permissions: {}
 # Serialize discovery and publishing so runs cannot reuse stale release lists
 # or race when updating the shared index branch.
