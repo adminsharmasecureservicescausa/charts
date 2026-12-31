@@ -5,12 +5,7 @@
 # We this hack we can use secrets configured in the organization.
 # NOTE: This workflow is maintained in the https://github.com/bitnami/support repository
 name: '[Support] PR review comment trigger'
-on:
-  workflow_run:
-    workflows:
-      - '\[Support\] PR review comment card movements'
-    types:
-      - completed
+on: workflow_dispatch
 permissions: {}
 jobs:
   pr-info:
