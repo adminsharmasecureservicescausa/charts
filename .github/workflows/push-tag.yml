@@ -2,14 +2,7 @@
 # SPDX-License-Identifier: APACHE-2.0
 
 name: '[CI/CD] Push tag'
-on: # rebuild any PRs and main branch changes
-  push:
-    branches:
-      - main
-    paths:
-      - 'bitnami/**'
-      - '!**.md'
-# Remove all permissions by default.
+on: workflow_dispatch
 permissions: {}
 jobs:
   get-chart:
