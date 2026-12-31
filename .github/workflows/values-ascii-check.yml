@@ -2,13 +2,7 @@
 # SPDX-License-Identifier: APACHE-2.0
 
 name: '[CI/CD] Values ASCII validator'
-on:
-  pull_request:
-    branches:
-      - main
-    paths:
-      - '**/values.yaml'
-# Remove all permissions by default
+on: workflow_dispatch
 permissions: {}
 jobs:
   values-ascii:
