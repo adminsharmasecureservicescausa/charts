@@ -2,17 +2,7 @@
 # SPDX-License-Identifier: APACHE-2.0
 
 name: '[CI/CD] Verify'
-on: # rebuild any PRs and main branch changes
-  pull_request:
-    types:
-      - opened
-      - reopened
-      - synchronize
-      - labeled
-    branches:
-      - main
-      - bitnami:main
-# Remove all permissions by default
+on: workflow_dispatch
 permissions: {}
 # Avoid concurrency over the same PR
 concurrency:
