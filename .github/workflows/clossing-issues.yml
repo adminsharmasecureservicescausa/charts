@@ -3,11 +3,7 @@
 
 # NOTE: This workflow is maintained in the https://github.com/bitnami/support repository
 name: '[Support] Close Solved issues'
-on:
-  schedule:
-    # Hourly
-    - cron: '0 * * * *'
-# Remove all permissions by default. Actions are performed by Bitnami Bot
+on: workflow_dispatch
 permissions: {}
 jobs:
   stale:
