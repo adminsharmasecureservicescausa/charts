@@ -2,11 +2,7 @@
 # SPDX-License-Identifier: APACHE-2.0
 
 name: '[Support] Assign asset label'
-on:
-  pull_request_target:
-    types:
-      - opened
-# Remove all permissions by default
+on: workflow_dispatch
 permissions: {}
 jobs:
   assign-label:
