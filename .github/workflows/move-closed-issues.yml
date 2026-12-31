@@ -3,13 +3,7 @@
 
 # NOTE: This workflow is maintained in the https://github.com/bitnami/support repository
 name: '[Support] Move closed issues'
-on:
-  issues:
-    types:
-      - closed
-  pull_request_target:
-    types:
-      - closed
+on: workflow_dispatch
 permissions:
   issues: write
   pull-requests: write
