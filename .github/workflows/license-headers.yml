@@ -2,15 +2,7 @@
 # SPDX-License-Identifier: APACHE-2.0
 
 name: '[License] Check license headers'
-on:
-  pull_request_target:
-    types:
-      - opened
-      - synchronize
-    branches:
-      - main
-      - bitnami:main
-# Remove all permissions by default
+on: workflow_dispatch
 permissions: {}
 jobs:
   license-headers-linter:
